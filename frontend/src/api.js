@@ -1,8 +1,7 @@
-
 import axios from "axios";
 
 const API = axios.create({
-    baseURL: baseURL: "https://airbnb-clone-3kvo.onrender.com/api"
+    baseURL: "https://airbnb-clone-3kvo.onrender.com/api"
 });
 
 // Attach authentication token to every API request
